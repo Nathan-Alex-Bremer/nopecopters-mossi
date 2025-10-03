@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="5c16e4cd-b378-47cd-84cd-d7ca913402c5" version="1">
+  <Properties>
+    <Name>NopeCopter's Mossi (Yennenga)</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Adds the Mossi Kingdoms under Yennenga to Sid Meier's Civilization V.</Teaser>
+    <Description>Adds the Mossi Kingdoms under Yennenga to Sid Meier's Civilization V.</Description>
+    <Authors>NopeCopter</Authors>
+    <SpecialThanks>Arilasqueto, Ryanjames</SpecialThanks>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>1</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>1</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="AA9BF71E07A3FB366EAAB2557FF54073" import="1">Art/Graphics/BedouinsCampFlag45.dds</File>
+    <File md5="8B447436E4255C967354F128A521D4FC" import="1">Art/Graphics/BedouinsCampFlag80.dds</File>
+    <File md5="DD70FF9DA5DD7D666C976A657A907881" import="1">Art/Icons/MossiAlpha_128.dds</File>
+    <File md5="5BB9F0686DCC2A43E12CD5D3C4486914" import="1">Art/Icons/MossiAlpha_24.dds</File>
+    <File md5="7709A56533FBF4F455608D6BC87E7EFD" import="1">Art/Icons/MossiAlpha_256.dds</File>
+    <File md5="01A3B68078F98DAEB9C9EE6BFFB9044B" import="1">Art/Icons/mossiAlpha_32.dds</File>
+    <File md5="CE1C5D043D289BD90E6ABD528E32259D" import="1">Art/Icons/MossiAlpha_48.dds</File>
+    <File md5="0735C48203D8C121BEB6F91DAA4DC84D" import="1">Art/Icons/MossiAlpha_64.dds</File>
+    <File md5="712179844AA0FF22630FF3C62D0504F5" import="1">Art/Icons/MossiAtlas_128.dds</File>
+    <File md5="56E92101A6EF44BD237FF1A5C979D20B" import="1">Art/Icons/MossiAtlas_256.dds</File>
+    <File md5="5C7BBE484FBAA17C930581635BD676D1" import="1">Art/Icons/MossiAtlas_32.dds</File>
+    <File md5="E238027A1E5EF584322B2A10C19C4208" import="1">Art/Icons/MossiAtlas_45.dds</File>
+    <File md5="F6DA0223565C6E5F307D10F4A36D42E5" import="1">Art/Icons/MossiAtlas_64.dds</File>
+    <File md5="A2EFE8C7AEF5BCC5EE089006E2D3F024" import="1">Art/Icons/MossiAtlas_80.dds</File>
+    <File md5="28BB8F875E15D8B657497ACC9DEFB1F8" import="1">Art/Icons/MossiFlag32.dds</File>
+    <File md5="6322B513CD55327794FE88EFC365C116" import="1">Art/Icons/MossiFlagSV.dds</File>
+    <File md5="7A31266D02DF153612CA6493FB170A75" import="1">Art/Leaderscene/Yennenga.xml</File>
+    <File md5="FE47118610ED76536CAF5ED74CBE1614" import="1">Art/Leaderscene/Yennenga.dds</File>
+    <File md5="E6274BD9C074E33E4EBF0123DB9101A1" import="1">Art/Maps/MossiDOM.dds</File>
+    <File md5="EFB043D58CA68E0ED72CC79A992795BB" import="1">Art/Maps/MossiMap.dds</File>
+    <File md5="5F898BA6ED99791D5BC2F5232E083FCC" import="1">Audio/Hommage_a_Mama_Konate.mp3</File>
+    <File md5="3B0E810570660E05111B5343CD78BCA3" import="1">Audio/Song_for_Toomba.mp3</File>
+    <File md5="0717AB3B07476B78A1D99F208F164F9D" import="0">Core/Mossi_ArtDefines.sql</File>
+    <File md5="FB6923CF0140CD3E9B293ED06C7CBB4A" import="0">Core/Mossi_GameDefines.sql</File>
+    <File md5="7E2220354DDAF10CD379CF40C507ABB3" import="0">Core/Mossi_GameText.xml</File>
+    <File md5="83878DAF1C2697CB98B5B36EEE46101A" import="0">Core/Mossi_ModSupport.sql</File>
+    <File md5="A4A5CEB89194F974DCA415B10FDD7305" import="0">Lua/NC_Mossi_Functions.lua</File>
+    <File md5="CAA82521FA15E61223F9BEEC28DEC734" import="0">Lua/NC_Mossi_Functions.xml</File>
+    <File md5="72E24C04BE3B9DBB70BE35B88BEE2054" import="1">Lua/Utilities/PlotIterators.lua</File>
+    <File md5="9B09DB0BAA8DE38E4407AC91420F2985" import="1">Lua/Utilities/RouteConnections.lua</File>
+    <File md5="5754B1BE6E37A2F9D04D9D4149E5CDDF" import="1">Lua/Utilities/SaveUtils.lua</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>Core/Mossi_ArtDefines.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Mossi_GameDefines.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Mossi_GameText.xml</UpdateDatabase>
+      <UpdateDatabase>Core/Mossi_ModSupport.sql</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="InGameUIAddin" file="Lua/NC_Mossi_Functions.lua">
+      <Name>Lua Functions</Name>
+      <Description>function deez nuts</Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>

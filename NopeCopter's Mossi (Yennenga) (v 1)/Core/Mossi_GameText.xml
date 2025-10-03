@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 11/20/2013 3:43:32 AM -->
+<GameData>
+	<Language_en_US>
+		<!--CIVILIZATION-->
+		<Row Tag="TXT_KEY_CIV_NC_MOSSI_ADJECTIVE">
+			<Text>Mossi</Text>
+			<Gender>neuter:an</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NC_MOSSI_DESC">
+			<Text>Mossi Empire</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NC_MOSSI_SHORT_DESC">
+			<Text>The Mossi</Text>
+			<Gender>neuter:an</Gender>
+		</Row>
+		<!--TAL-->
+		<Replace Tag="TXT_KEY_CIV_TAL_NC_MOSSI_DESC">
+			<Text>Mossi</Text>
+		</Replace>
+		<!--Pedia-->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_1">
+			<Text>The Mossi are an ethnic group native to modern Burkina Faso, primarily the Volta River basin. The Mossi once controlled a large West Africa empire that emerged in the 12th century AD, prospering and evolving until French colonisation in 1896. They were considered masters of cavalry, constantly in conflict with the larger Saheling states such as Mali and Songhai.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_2">
+			<Text>Geography and Climate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_2">
+			<Text>The Mossi are the largest ethnic group in Burkina Faso, constituting 52% of the population, or about 11.1 million people. The Mossi are centered around the Volta River basin in the center of the country. They inhabit a relatively dry tropical savanna that experiences a wet and dry season.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_3">
+			<Text>Beginnings of the Mossi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_3">
+			<Text>According to tradition, the Mossi comes from the marriage of a Dagomba princess and Mandé hunter. Yennenga was a warrior princess, daughter of a king of Dagomba in what is now northeastern Ghana. While fleeing her kingdom on horseback, she lost her way and was rescued by Rialé, a solitary Mandé hunter. They got married and gave birth to the first true Mossi, Ouedraogo, who is recognised as the father of Mossi people. Ouedraogo visited his grandfather in Dagomba at the age of fifteen and received four horses, 50 cows, and the support of a number of Dagomba horsemen. With these forces, Ouedraogo conquered the Boussansi tribes, married a woman named Pouiriketa who gave him three sons, and built the city of Tenkodogo. The oldest of Ouedraogo's sons was Diaba Lompo, who founded the city of Fada N'gourma. The second son, Rawa, became the ruler of Zondoma Province. His third son, Zoungrana, became the ruler in Tenkodogo after Wedraogo died. Zoungrana married Pouitenga, a woman sent from the chief of the Ninisi tribes, and the resulting intermarriage between the Dagomba, the Boussansi, and the Ninisi produced a new tribe called the Mossi. Zoungrana and Pouitenga had a son, Oubri, who further expanded the kingdom by conquering the Kibissi and some Gurunsi tribes. Oubri was likely the founder of Ougadougou and its dynasty.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_4">
+			<Text>Founding the Kingdoms</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_4">
+			<Text>Following Oubri, centralization and small-scale expansion of the kingdoms were the primary tasks. The Ouagadougou dynasty retained control in Ouagadougou, but the other kingdoms established by the sons of Ouedraogo retained independence in Tenkodogo, Fada N'gourma, and Zondoma. Under the fifth ruler, Komdimie, two revolutions were started by members of the Ouagadougou dynasty with the establishment of the Kingdom of Yatenga to the north, as well as the Kingdom of Rizim. War between Komdimie and Yatenga lasted for many years, with Yatenga eventually conquering the independent Mossi state of Zondoma. At the same time, Komdimie created a new level of authority for his sons as Dimas of separate provinces, with some autonomy but recognizing the sovereignty of the Ouagadougou dynasty. This system of taking over territory and appointing sons as Dimas would become the standard for Ouagadougou going forward.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_5">
+			<Text>Conflicts the the Niger River Empires</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_5">
+			<Text>The increasing power of the Mossi kingdoms resulted in larger conflicts with regional powers. The Kingdom of Yatenga became a major threat to the Songhai Empire between 1328 and 1477, taking over Timbuktu and sacking the important trading post of Macina. When Askia Mohammad I became the leader of the Songhai Empire, eager to spread Islam, he waged a holy war against the Mossi kingdoms in 1497. Although the Mossi forces were defeated in this effort and came under Songhai rule, they resisted attempts to impose Islam. With the conquest of the Songhai by the Moroccans of the Saadi dynasty in 1591, the Mossi states re-established their independence.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_6">
+			<Text>Zenith</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_6">
+			<Text>By the 1700s, the Mossi kingdoms had increased significantly in terms of economic and military power. The Mossi kingdoms' foreign trade relations throughout Africa grew much stronger and more widespread, with notable connections to the Fula kingdoms and the Mali Empire. These relations included many conflicts, with the Mossi being attacked by a variety of African forces. Although there were a number of jihad states in the region trying to forcibly spread Islam, namely the Massina Empire and the Sokoto Caliphate, the Mossi kingdoms largely retained their traditional religious and ritual practices.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_7">
+			<Text>Colonial Period</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_7">
+			<Text>When the French arrived and claimed the area in 1896, Mossi resistance ended with the capture of their capital at Ouagadougou. In 1919, certain provinces from Côte d'Ivoire were united into a separate colony called the Upper Volta in the French West Africa federation. In 1932, the new colony was dismembered in a move to economize; it was reconstituted in 1937 as an administrative division called the Upper Coast. After World War II, the Mossi renewed their pressure for separate territorial status, and on September 4, 1947, Upper Volta became a French West African territory again in its own right. A revision in the organization of French Overseas Territories began with the passage of the Basic Law (Loi Cadre) of July 23, 1956. This act was followed by reorganizational measures approved by the French parliament early in 1957 that ensured a large degree of self-government for individual territories. Upper Volta became an autonomous republic in the French community on December 11, 1958.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_HEADING_8">
+			<Text>Into the Present</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_CIVS_NC_MOSSI_TEXT_8">
+			<Text>The Republic of Upper Volta declared independence on 5 August 1960, however it was riddled with corruption. Factional infighting developed between moderates and radicals led by the famous left wing politician Captain Thomas Sankara, who was appointed prime minister in January 1983. The internal political struggle and Sankara's ideology led to his arrest and subsequent efforts to bring about his release, directed by Captain Blaise Compaoré. This release effort resulted in yet another military coup d'état on August 4, 1983, placing Thomas Sankara in power. On August 4, 1984, Upper Volta changed its name to Burkina Faso, meaning "the country of honorable people." Sankara's reforms ended up being quite successful, making him a role model for the lower classes across Africa, but they also made him an enemy of many of the elites, as well as the French government. On 15 October 1987, Sankara was assassinated by troops led by Blaise Compaoré, who assumed leadership of the country shortly thereafter. Compaoré remained in power until 2014, when he was forced to resign amid protests. Since then, however, Burkina Faso has fallen into chaos - the position of head of state has become a revolving door, with various leaders taking power in short-lived coup d'etats, and an ongoing Islamic insurgency.</Text>
+		</Row>
+		<!--Cities-->
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_01">
+			<Text>Ouagadougou</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_02">
+			<Text>Tenkodogo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_03">
+			<Text>Yatenga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_04">
+			<Text>Fada N'gourma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_05">
+			<Text>Nanumba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_06">
+			<Text>Dagomba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_07">
+			<Text>Mamprusi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_08">
+			<Text>Oula</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_09">
+			<Text>Larle</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_10">
+			<Text>Gounghin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_11">
+			<Text>Bilbalogho</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_12">
+			<Text>Kamsaoghin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_13">
+			<Text>Ouahigouya</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_14">
+			<Text>Kongoussi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_15">
+			<Text>Kaya</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_16">
+			<Text>Koudougou</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_17">
+			<Text>Manga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_18">
+			<Text>Koupela</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_19">
+			<Text>Bousla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_20">
+			<Text>Gambaga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_21">
+			<Text>Zondoma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_22">
+			<Text>Ouidi Wafe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_23">
+			<Text>Loropeni</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_24">
+			<Text>Bura</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_25">
+			<Text>Boussansi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_26">
+			<Text>Ninisi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_27">
+			<Text>Rapadama</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_28">
+			<Text>Jegemtenga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_29">
+			<Text>Boore</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_30">
+			<Text>Soubeira-Natenga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_31">
+			<Text>Sirgue</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_32">
+			<Text>Sondré</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_33">
+			<Text>Risiam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_34">
+			<Text>Zitenga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_35">
+			<Text>Kaséba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_36">
+			<Text>Moundia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_37">
+			<Text>Tarmounouma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_38">
+			<Text>Yako</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MOSSI_39">
+			<Text>Gourcy</Text>
+		</Row>
+		<!--Spies-->
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_0">
+			<Text>Ouedraogo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_1">
+			<Text>Tiiga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_2">
+			<Text>Salam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_3">
+			<Text>Karim</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_4">
+			<Text>Wendmi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_5">
+			<Text>Baaga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_6">
+			<Text>Poko</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_7">
+			<Text>Kenga</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_8">
+			<Text>Awa</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MOSSI_9">
+			<Text>Relwende</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<!--LEADER-->
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI">
+			<Text>Yennenga</Text>
+		</Row>
+		<!--Pedia-->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_NAME">
+			<Text>Yennenga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_TEXT_1">
+			<Text>Yennenga was a semi-legendary Princess of Dagomba, northern Ghana. Accounts of her are varied as her story has been passed down through oral tradition, and many different versions of the tale exist, but there is a general consensus that she was a feared warrior and horse rider.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_HEADING_2">
+			<Text>Early Life</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_TEXT_2">
+			<Text>Yennenga was the daughter of King Nedega, who ruled over the Dagomba Kingdom. Yennenga's three brothers all commanded their own battalions, and as she grew, Yennenga also learnt the skills of a warrior. She was an expert horse rider and learnt how to use a javelin, spear and bow. She was a match for any of the men in her father's armies, and soon she led her own command. She led her army to success in many battles, especially against the neighbouring Malinké people. Across the land she became known for her skills in battle, becoming a feared warrior. She is sometimes known as 'Yennenga the Svelte', as she was very tall and slim; and sometimes mistaken for a man when she rode with her battalion. She was so important to her father's battle plans that, as she reached the age where most of her friends were getting married, he banned her from doing so.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_HEADING_3">
+			<Text>Familial Conflict</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_TEXT_3">
+			<Text>Yennenga continued to be obedient to her father, but she was tired of being in battles all the time, and wanted to fall in love and marry, like so many of her friends had. No matter how much she asked, her father continued to refuse her this request. One story tells us that Yennenga planted some wheat outside of her father's house. When the wheat grew, instead of harvesting it she left it to wither and die. When her father angrily asked her why she had done this. She responded that, by preventing her marriage, he was letting her rot, just like the wheat had done. He wasn't very happy that she had spoken to him so boldly, and some stories say that he imprisoned her because of this! But Yennenga had friends among the King's guards. One night, one of the king's horsemen helped her escape from the prison, and the two fled.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_HEADING_4">
+			<Text>Husband and Son</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_TEXT_4">
+			<Text>Both rode long into the night and were later attacked by Malinke warriors. Yennenga and her benefactor drove off their attackers, but the horseman paid for the victory with his life. Yennenga was now alone in the middle of the forest, far, far away from Gambaga. Bravely she decided to ride further north. At one point in the journey, she had to cross a river. Braving strong currents she and her horse managed to negotiate the river. She was exhausted from the effort and lay on the back of her horse when she saw a house. It belonged to Riale, a famous elephant hunter. Riale fell in love with Yennenga straight away. In time, they had a son who came to be called Ouedraogo (male horse), a name that's now quite common among the Burkinabe.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_HEADING_5">
+			<Text>Ouedraogo, the Mossi Emperor</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_TEXT_5">
+			<Text>As Ouedraogo grew, Yennenga taught him the art of riding, hunting, and war, thanks to the use of the bow and the javelin. Riale, meanwhile, taught him how to hunt large animals, such as elephants, leopards and lions. These two skill sets combined allowed Ouedraogo to become an accomplished warrior. At the age of 15, Ouedraogo visited his grandfather in Dagomba and was given four horses, 50 cows, and a number of Dagomba horsemen joined his forces. With these forces, Ouedraogo conquered the Boussansi tribes and founded the city of Tenkodogo, the first true Mossi city, and proclaimed himself king, with Yennenga serving as queen regent. Ouedraogo went on to marry a woman named Pouiriketa who gave him three sons, and these sons went on to found additional Mossi kingdoms and further build the Mossi identity.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_HEADING_6">
+			<Text>Legacy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_TEXT_6">
+			<Text>Today in Burkina Faso, and across the region, Yennenga's legacy remains. There are statues of her, roads named after her, and even an African film award which is known as the Yennenga Gold Stallion topped with a golden woman riding a horse and holding a spear. Perhaps most notably, the national football team of Burkina Faso is even called  'Les Étalons' which means 'The Stallions', after Yennenga's famous horse. Her story has inspired many, who see her as a symbol of a woman with a strong character and an independent mind, as well as a symbol of the Mossi spirit.</Text>
+		</Row>
+		<!--Lived-->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_LIVED">
+			<Text>12th Century AD</Text>
+		</Row>
+		<!--Titles-->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_SUBTITLE">
+			<Text>Queen Regent of the Mossi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_MOSSI_TITLES_1">
+			<Text>Princess of Dagomba</Text>
+		</Row>
+		<!--DOM-->
+		<Row Tag="TXT_KEY_CIV_DAWN_NC_MOSSI_TEXT">
+			<Text>Greetings Princess Yennenga, great enemy of the Malinke and Mother to the Mossi people! It is you who the Mossi people regard as their progenitor, and the legend that surrounds you would serve as the basis of the Mossi political model, one that would endure to the present day. A warrior Princess of Dagomba in Northern Ghana, you defied your father by fleeing into the wilderness, bearing a son who would become the first Mossi and the founder of a people that could stand against mighty empires and the imposition of Islam for centuries. As Songhai and Mali faded into the history books, the Mossi would continue to expand and prosper, evading French colonization until 1896. Even this did not mark the end of the Mossi, however, as they, among others, declared their independence in 1960 to form the republic of Burkina Faso, where you, Yennenga, are immortalised as a national symbol![NEWLINE][NEWLINE]Brave Yennenga, now the time has come for you to ride out to your people's aid and reforge the Mossi Empire! Will your followers ride across the world to build an ever expanding federation of kingdoms? Or will you welcome the religion and culture of others with open arms? Can you build a civilization to stand the test of time?</Text>
+		</Row>
+		<!--Responses-->
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_FIRSTGREETING_1">
+			<Text>Who are you? Another enemy? If you are here expecting an easy target, be aware - I am princess Yennenga of Dagomba, mother of the Mossi, and I will not fall without a fight.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_DEFEATED_1">
+			<Text>You may have defeated me, but the spirit of my people will live on.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_ATTACKED_HOSTILE_1">
+			<Text>A challenge, is it? Very well. I've been itching for another fight.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_DEC_FRIENDSHIP_1">
+			<Text>Would you be interested in a partnership, facing the world together under a public Declaration of Friendship?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_DENOUNCE_1">
+			<Text>What a sad, pathetic wretch you are. I've half a mind to crush you underneath my stallion's hooves.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_DENOUNCE_FRIEND_1">
+			<Text>Being tied to you has been draining - it's time I cut you off and let the world know of your ills.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_DOW_GENERIC_1">
+			<Text>Face my spear, scoundrel!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_RESPONSE_TO_BEING_DENOUNCED_1">
+			<Text>You dare say those things to me? I'll make you eat those words!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_INFLUENTIAL_ON_AI_1">
+			<Text>Our people are eating your sagabo and wearing indigo-dyed clothing. I worry the rest of the world will also succumb to the influence of your culture.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MOSSI_INFLUENTIAL_ON_HUMAN_1">
+			<Text>We are glad to see your people are eating our sagabo and wearing our indigo-dyed cloth. What marvelous works our culture has developed!</Text>
+		</Row>
+		<!--UNIQUE TRAIT-->
+		<Row Tag="TXT_KEY_TRAIT_NC_MOSSI_SHORT">
+			<Text>Naam and Tenga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NC_MOSSI">
+			<Text>Naam and Tenga - Mounted units generate [ICON_CULTURE] Culture when built, promoted, or killed. [ICON_CONNECTED] City Connections provide [ICON_CULTURE] Culture and another bonus to both your [ICON_CAPITAL] Capital and the connected city - [ICON_PRODUCTION] Production if the city is a [ICON_CAPITAL] Capital, and [ICON_FOOD] Food otherwise.</Text>
+		</Row>
+		<!--Dummies-->
+		<Row Tag="TXT_KEY_BUILDING_DUMMY_NC_MOSSI_PALACE">
+			<Text>Mossi Palace</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DUMMY_NC_MOSSI_PALACE_HELP">
+			<Text>False Palace for the Mossi. Does not make the city a [ICON_CAPITAL] Capital, but does provide most of the same benefits.[NEWLINE][NEWLINE]Contains 1 slot for a Great Work of Art.[NEWLINE][NEWLINE]Provides no bonuses for [ICON_CONNECTED] Connecting other Cities to this one, but provides unique bonuses on [ICON_CONNECTED] Connecting to your real [ICON_CAPITAL] Capital.[NEWLINE][NEWLINE]+3 [ICON_PRODUCTION] Production, +3 [ICON_RESEARCH] Science, +3 [ICON_GOLD] Gold</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_CULTURE_DUMMY">
+			<Text>Mossi Culture Dummy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_CULTURE_DUMMY_HELP">
+			<Text>+1 [ICON_CULTURE] Culture.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_PRODUCTION_DUMMY">
+			<Text>Mossi Production Dummy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_PRODUCTION_DUMMY_HELP">
+			<Text>+1 [ICON_PRODUCTION] Production.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_FOOD_DUMMY">
+			<Text>Mossi Food Dummy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_FOOD_DUMMY_HELP">
+			<Text>+1 [ICON_FOOD] Food.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_HAPPINESS_DUMMY">
+			<Text>Mossi Happiness Dummy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_MOSSI_HAPPINESS_DUMMY_HELP">
+			<Text>+1 [ICON_HAPPINESS_1] Happiness.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DUMMY_NC_MOSSI_FOUNDER_HORSES">
+			<Text>Mossi Horse Dummy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DUMMY_NC_MOSSI_FOUNDER_HORSES_HELP">
+			<Text>Denotes that the Unit which founded this City came from a City with a source of [ICON_RES_HORSE] Horses.</Text>
+		</Row>
+		<!--UNIQUE 1-->
+		<Row Tag="TXT_KEY_BUILDING_NC_NAABA_COURT">
+			<Text>Naaba Court</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_NAABA_COURT_HELP">
+			<Text>Replaces the Circus. Doesn't require [ICON_RES_HORSE] Horses, but instead creates a source of [ICON_RES_HORSE] Horses if the city was founded by a unit from a City with [ICON_RES_HORSE] Horses. When connected to your original [ICON_CAPITAL] Capital, provides +1 [ICON_HAPPINESS_1] Happiness to this City, the [ICON_CAPITAL] Capital, and any other [ICON_CAPITAL] Capitals connected to your original [ICON_CAPITAL] Capital.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_NAABA_COURT_STRATEGY">
+			<Text>The Naaba Court is a powerful tool to support expansion. The hefty [ICON_HAPPINESS_1] Happiness boost it provides prevents your large empire from revolting, and the extra [ICON_RES_HORSE] Horses help fuel an ever-growing mounted army.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_NAABA_COURT_TEXT">
+			<Text>Naaba courts (Naaba meaning 'lord') were the palaces of powerful kings and their noblemen, similar to the courts of European nobles. In modern times, the Mogho Naaba, or Emperor of the Mossi, attends a ceremony every Friday at 8 AM in the Burkinabe capital Ouagadougou, whereby he pretends as if he is going to war, and then is persuaded not to by nobles, chiefs and servants. This honors an event that occurred over 400 years ago, when the Emperor was dissuaded from starting a potentially bloody war, much to the relief of his people. A feast then ensues where gifts are presented to their Emperor. Naaba courts also often contain large amounts of art, which the Nakombse (the ruling class of the Mossi) use to validate their rule. Bridles, saddles, stirrups and other objects associated with the horse are very important. In addition, Mossi chiefs use carved wooden figures to represent their royal ancestors. These figures are displayed each year at royal festivals called na possum, when the heads of each household in the community reaffirm their allegiance and loyalty to the chief.</Text>
+		</Row>
+		<!--Promotions-->
+		<Row Tag="TXT_KEY_PROMOTION_NC_MOSSI_FROM_HORSE_CITY">
+			<Text>From Horse City Marker</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_NC_MOSSI_FROM_HORSE_CITY_HELP">
+			<Text>Marks a Unit capable of Founding a City that was built in a City with [ICON_RES_HORSE] Horses.</Text>
+		</Row>
+		<!--UNIQUE 2-->
+		<Row Tag="TXT_KEY_UNIT_NC_NAKOMBSE">
+			<Text>Nakombse</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_NAKOMBSE_HELP">
+			<Text>Replaces the Knight. May pillage for free. At Level 4, may be expended to found a city with a (fake) Palace, or to build a (fake) Palace in another city (these cities are counted as capitals).</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_NAKOMBSE_STRATEGY">
+			<Text>The Nakombse is a crucial tool of both warfare and expansion, being able to pillage and raid enemy tiles with no cost to provide Gold and keep itself healthy, and then turn its military successes into either a powerful new city or a dramatic bonus to an already-settled city.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_NAKOMBSE_TEXT">
+			<Text>Mossi society was divided into two classes, the Nakombse and Tengbiise. Nakombse were the political elite and noblemen who claimed to be direct descendents of the original Mossi warriors who founded the Empire, whereas Tengbiise were the inhabitants of places annexed by the Mossi. Tengbiise were a craftsman and spiritual class, and though they could never access political authority, they were nonetheless respected for their services and entitlement to the land that they had inhabited since ancient times. Nakombse noblemen would organise campaigns to annex unclaimed lands to create new kingdoms, often traveling deep into enemy territory.</Text>
+		</Row>
+		<!--Notifications-->
+		<Row Tag="TXT_KEY_UNIT_NC_MOSSI_FOUND_PALACE_HELP">
+			<Text>Place a Mossi Palace in this city by expending this Unit.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>
